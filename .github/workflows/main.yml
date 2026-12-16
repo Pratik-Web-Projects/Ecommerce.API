@@ -4,6 +4,7 @@ name: Ecommerce API Build
 on:
   pull_request:
     branches:
+      - dev
       - master
     types:
       - opened
@@ -30,7 +31,7 @@ jobs:
           dotnet-version: '10.0.x'
 
       - name: Restore dependencies
-        run: dotnet restore
+        run: dotnet restore Ecommerce.API.slnx
 
       - name: Build application
-        run: dotnet build --configuration Release --no-restore
+        run: dotnet build Ecommerce.API.slnx --configuration Release --no-restore
