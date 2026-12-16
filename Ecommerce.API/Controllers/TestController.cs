@@ -9,7 +9,7 @@ namespace Ecommerce.API.Controllers
         [HttpGet]
         public IActionResult Get()
         {
-            return Ok("API is working!");
+            return Ok("API is working test!");
         }
 
         [HttpGet("status")]
